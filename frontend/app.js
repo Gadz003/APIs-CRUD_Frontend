@@ -195,5 +195,5 @@ function showRegister() {
 }
 
 // ---------- Sessão ----------
-// Token expira em 1h (backend). Sempre iniciamos na tela de cadastro.
-showRegister();
+// Token expira em 1h (backend). Sempre iniciamos na tela de login.
+showLogin();
